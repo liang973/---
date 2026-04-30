@@ -1,0 +1,6 @@
+*.backup-*
+*.test-backup
+*.insert-test
+*.log
+.env
+auths/
